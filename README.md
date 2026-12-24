@@ -73,7 +73,7 @@ Same functions, smaller parts. The schematic sheets are grouped by function: [sc
 
 | Check | Result |
 |---|---|
-| Score, measured by loading the finished STEP file again | 7567.5 |
+| Score: box measured from the finished STEP file, vias and layers counted in the KiCad boards | 7567.5 |
 | KiCad design rules, open connections, schematic against board, electrical rules | 0 errors on all three boards |
 | Connector pins and functions against comma's original netlist | everything agrees |
 | Overlay sheets: joints that meet the right pad when the sheet lies face down | 164 of 164 |
@@ -87,7 +87,8 @@ Same functions, smaller parts. The schematic sheets are grouped by function: [sc
 
 ```sh
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
-PY=.venv/bin/python bash check.sh      # needs KiCad 10 from Flathub
+.venv/bin/python model/measure.py      # only the score, needs no KiCad
+PY=.venv/bin/python bash check.sh      # everything, needs KiCad 10 from Flathub
 ```
 
 ## What it costs
