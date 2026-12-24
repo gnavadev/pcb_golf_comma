@@ -2,14 +2,6 @@
 
 Where every part, footprint, model and main idea in FrontFold came from.
 
-## Not used
-
-Nothing in this design was opened in, copied from or adapted from Project 7999 (Anas Malas) or from any
-other entry. One feature has a loose resemblance and is named here on purpose: this design also makes its
-own DC jack around a bare centre pin instead of using a bought jack. The parts, layout and mounting here
-were drawn from scratch: a flattened 2.0 mm pin lying in a slot of the flex, two Mill-Max spring pins on one
-side of the barrel and a fixed brass strip on the other.
-
 ## Ideas
 
 | Idea | Source |
