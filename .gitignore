@@ -1,0 +1,12 @@
+# written by check.sh and KiCad
+hardware/main/board.json
+hardware/main/copper.json
+hardware/main/coverlay.json
+hardware/main/main.net
+hardware/*/drc.json
+hardware/*/erc.json
+*.kicad_prl
+*-backups/
+fp-info-cache
+__pycache__/
+.venv/

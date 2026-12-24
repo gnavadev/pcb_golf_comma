@@ -1,0 +1,68 @@
+(footprint "Wire_W1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "ends of an insulated 0.1 mm wire, soldered onto the pads below")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "4b884f48-02a3-4ada-b37c-4ef0a098f720")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Value" "Wire_W1"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5afb7415-94fc-4925-8ee2-2830916be077")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5c61d045-7525-4ee7-8ab0-03e4df549592")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "425d4d02-e941-45f9-9461-f75e78606119")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd exclude_from_pos_files)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "1" smd circle
+		(at -3.238 -6.8)
+		(size 0.2 0.2)
+		(layers "F.Cu" "F.Mask")
+		(uuid "71e03fe4-c150-4fb9-89d9-e16eb20d5254")
+	)
+	(pad "2" smd circle
+		(at 3.237 6.8)
+		(size 0.2 0.2)
+		(layers "F.Cu" "F.Mask")
+		(uuid "2b2734c8-243d-4330-b70f-0470678f11dd")
+	)
+	(embedded_fonts no)
+)

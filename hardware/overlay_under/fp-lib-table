@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "frontfold")(type "KiCad")(uri "${KIPRJMOD}/../lib/frontfold.pretty")(options "")(descr "FrontFold parts"))
+)

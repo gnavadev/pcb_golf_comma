@@ -1,0 +1,11 @@
+(version 1)
+# JLCPCB one-layer flex limits
+(rule "copper to outline and slots 0.30 mm"
+  (constraint edge_clearance (min 0.299mm)))
+(rule "gold contact fingers to outline 0.20 mm"
+  (condition "A.Type == 'Pad' && (A.Reference == 'J3' || A.Reference == 'J5' || A.Reference == 'J6' || A.Reference == 'J7' || A.Reference == 'J8')")
+  (constraint edge_clearance (min 0.199mm)))
+# one copper layer: KiCad always lists a second one, nothing may be on it
+(rule "back layer stays empty"
+  (layer "No_copper")
+  (constraint disallow track via buried_via micro_via pad zone text graphic hole footprint))

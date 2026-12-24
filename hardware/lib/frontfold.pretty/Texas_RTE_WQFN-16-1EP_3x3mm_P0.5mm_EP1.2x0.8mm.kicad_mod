@@ -1,0 +1,233 @@
+(footprint "Texas_RTE_WQFN-16-1EP_3x3mm_P0.5mm_EP1.2x0.8mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Texas RTE WQFN, 16 Pin (https://www.ti.com/lit/ds/symlink/tps43060.pdf#page=40)")
+	(tags "Texas WQFN NoLead")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "9bada3e0-4dd6-4d32-a9d2-77a2b593082b")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.06)
+			)
+		)
+	)
+	(property "Value" "Texas_RTE_WQFN-16-1EP_3x3mm_P0.5mm_EP1.2x0.8mm"
+		(at 0 2.83 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d72de5f0-9f66-4ef6-9ab9-01a68da0336e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c7b2a20d-4acc-459b-a651-12480e82829e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6d19c205-8056-4d0f-b856-d545bcee97cd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "package/no_lead"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "c45e482e-6afa-4205-85a0-11d3e8f05d57")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.975 -1.975)
+		(end 1.975 1.975)
+		(stroke
+			(width 0.02)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "b2afd1ff-8808-4d03-8965-c0a443902c60")
+	)
+	(fp_poly
+		(pts
+			(xy -0.75 -1.5) (xy 1.5 -1.5) (xy 1.5 1.5) (xy -1.5 1.5) (xy -1.5 -0.75)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "a1627eff-e744-489f-9b36-d734677ff721")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "f2a9385b-d59c-40de-bf64-9dbb4a7c7156")
+		(effects
+			(font
+				(size 0.75 0.75)
+				(thickness 0.11)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -1.4375 -0.75)
+		(size 0.875 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "01718245-c986-4782-bad6-d18c713c10c7")
+	)
+	(pad "2" smd roundrect
+		(at -1.4375 -0.25)
+		(size 0.875 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "c3bfef12-da67-480b-9cce-abf42e335b3c")
+	)
+	(pad "3" smd roundrect
+		(at -1.4375 0.25)
+		(size 0.875 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "ca306707-6dfb-4ad0-ba69-5222c6e9cc63")
+	)
+	(pad "4" smd roundrect
+		(at -1.4375 0.75)
+		(size 0.875 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "6e571c3e-3669-46d0-9c58-1427a5f74a46")
+	)
+	(pad "5" smd roundrect
+		(at -0.75 1.4375)
+		(size 0.25 0.875)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "5f58c0b8-adc0-40a7-b8d4-f51b2aa72a88")
+	)
+	(pad "6" smd roundrect
+		(at -0.25 1.4375)
+		(size 0.25 0.875)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "dffa7dd0-da20-4849-bb3b-4db78a15fc60")
+	)
+	(pad "7" smd roundrect
+		(at 0.25 1.4375)
+		(size 0.25 0.875)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "21e212ca-05a5-4dad-88c7-140e421de115")
+	)
+	(pad "8" smd roundrect
+		(at 0.75 1.4375)
+		(size 0.25 0.875)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "2022cbfc-6185-43b5-b7d6-0ccac3f21385")
+	)
+	(pad "9" smd roundrect
+		(at 1.4375 0.75)
+		(size 0.875 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "e644a131-6ade-4e89-b5c3-51ff3fdca43d")
+	)
+	(pad "10" smd roundrect
+		(at 1.4375 0.25)
+		(size 0.875 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "d9e7b742-e86b-48d9-ac54-4031dc75d309")
+	)
+	(pad "11" smd roundrect
+		(at 1.4375 -0.25)
+		(size 0.875 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "c78ff0bc-e84d-4c8c-aa89-f54708cecb11")
+	)
+	(pad "12" smd roundrect
+		(at 1.4375 -0.75)
+		(size 0.875 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "deb00284-0b07-4883-a18a-d98c52e321fc")
+	)
+	(pad "13" smd roundrect
+		(at 0.75 -1.4375)
+		(size 0.25 0.875)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "c6c93dfe-ceeb-48c2-b7ce-a9943ece7bc8")
+	)
+	(pad "14" smd roundrect
+		(at 0.25 -1.4375)
+		(size 0.25 0.875)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "71423c10-154d-4c28-8f4a-457171da63d9")
+	)
+	(pad "15" smd roundrect
+		(at -0.25 -1.4375)
+		(size 0.25 0.875)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "584b59e6-141a-41ff-a030-b2c9077237f0")
+	)
+	(pad "16" smd roundrect
+		(at -0.75 -1.4375)
+		(size 0.25 0.875)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "876dde18-0530-4504-ab77-ed8aa40dc844")
+	)
+	(pad "17" smd rect
+		(at 0 0)
+		(size 0.8 0.8)
+		(property pad_prop_heatsink)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 2)
+		(uuid "4624d3bf-2faa-4d1c-af6d-c854f63285c9")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../lib/3d/WQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

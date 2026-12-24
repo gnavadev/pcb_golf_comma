@@ -1,0 +1,265 @@
+(footprint "SW_SPST_CK_KXT3"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "https://www.ckswitches.com/media/1465/kxt3.pdf")
+	(tags "Switch SPST KXT3")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "da11cc72-a115-4a5c-82df-a00913290762")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.06)
+			)
+		)
+	)
+	(property "Value" "SW_SPST_CK_KXT3"
+		(at 0 2 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c6f5f1a6-9987-4f15-ad68-fa11ffc675c7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d7edd390-fb2a-4932-af6b-67baf26eb8da")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "986f4bdf-6a73-4355-830e-d8941eeb2723")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers yes)
+	(fp_rect
+		(start -2 -1.15)
+		(end 2 1.15)
+		(stroke
+			(width 0.02)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "ebdef0fe-945d-43fa-9da2-a0304d1ecd7f")
+	)
+	(fp_line
+		(start -1.75 -0.65)
+		(end -1.75 -0.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5e195990-185f-4b0f-a360-554cf81d095c")
+	)
+	(fp_line
+		(start -1.75 -0.4)
+		(end -1.5 -0.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "124e1e14-bcee-4253-9532-755da226412b")
+	)
+	(fp_line
+		(start -1.75 0.4)
+		(end -1.75 0.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1a403ad1-4528-482e-b4ba-09b5a58402e1")
+	)
+	(fp_line
+		(start -1.75 0.65)
+		(end -1.5 0.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "806cf94d-8717-4667-a46c-a656d981e7f1")
+	)
+	(fp_line
+		(start -1.5 -1)
+		(end 1.5 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fb6900f4-96b8-4277-b80d-9375864d2fa2")
+	)
+	(fp_line
+		(start -1.5 -0.65)
+		(end -1.75 -0.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9cf96b00-4a04-4873-9d16-0912d073d45b")
+	)
+	(fp_line
+		(start -1.5 0.15)
+		(end -1.75 0.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "96539aae-7eb1-4f7f-ab97-cc4c89c5ad24")
+	)
+	(fp_line
+		(start -1.5 1)
+		(end -1.5 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3d6e84e2-af91-491d-badb-c9ab24182824")
+	)
+	(fp_line
+		(start 1.5 -1)
+		(end 1.5 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "38dc98d1-3c4a-47b0-b13b-e5d09346f222")
+	)
+	(fp_line
+		(start 1.5 -0.65)
+		(end 1.75 -0.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9daaba8e-4e90-4149-baf1-40491f1af206")
+	)
+	(fp_line
+		(start 1.5 0.15)
+		(end 1.75 0.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3d6a48fc-c13b-45f7-81f7-703cce540f1a")
+	)
+	(fp_line
+		(start 1.5 1)
+		(end -1.5 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "60684ae2-841b-49db-b36c-a002bd4dd70e")
+	)
+	(fp_line
+		(start 1.75 -0.65)
+		(end 1.75 -0.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0c7adbb8-1a97-4c92-bf4f-db7c182293a0")
+	)
+	(fp_line
+		(start 1.75 -0.4)
+		(end 1.5 -0.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c727fecd-6b53-4c60-91e2-388158627afb")
+	)
+	(fp_line
+		(start 1.75 0.4)
+		(end 1.75 0.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0372004d-ab54-4a8a-a013-9cd7b6b26b21")
+	)
+	(fp_line
+		(start 1.75 0.65)
+		(end 1.5 0.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c2613177-9faa-4092-a24b-be3d4a629a6a")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "23fb132b-27b9-45e7-ae09-ccedab2bd751")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.075)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.625 0)
+		(size 0.55 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e9817ded-720a-4222-9d27-f329018c6e44")
+	)
+	(pad "2" smd rect
+		(at 1.625 0)
+		(size 0.55 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0aa88277-f4f0-4a37-bfc3-980db0a8cb9a")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../lib/3d/SW_SPST_CK_KXT3.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
